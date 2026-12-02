@@ -21,59 +21,59 @@
   "links": [
     {
       "title": "获取激活码",
-      "url": "https://yun.txootd.cn/shop/KEAL",
+      "url": "https://yun.xhz123.icu/shop/KEAL",
       "icon": "link-simple"
     }
   ],
   "downloads": {
     "xmrw5": {
       "version": "1.0.0",
-      "file_name": "downloads/环间短语-方屏款-重新签名候选.rpk",
+      "file_name": "downloads/短语-方屏.rpk",
       "versionCode": 1
     },
     "xmrw5xring": {
       "version": "1.0.0",
-      "file_name": "downloads/环间短语-方屏款-重新签名候选.rpk",
+      "file_name": "downloads/短语-方屏.rpk",
       "versionCode": 1
     },
     "xmrw6": {
       "version": "1.0.0",
-      "file_name": "downloads/环间短语-方屏款-重新签名候选.rpk",
-      "versionCode": 1
-    },
-    "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/环间短语-胶囊屏款-重新签名候选.rpk",
-      "versionCode": 1
-    },
-    "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/环间短语-胶囊屏款-重新签名候选.rpk",
+      "file_name": "downloads/短语-方屏.rpk",
       "versionCode": 1
     },
     "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/环间短语-方屏款-重新签名候选.rpk",
-      "versionCode": 1
-    },
-    "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/环间短语-胶囊屏款-重新签名候选.rpk",
-      "versionCode": 1
-    },
-    "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/环间短语-胶囊屏款-重新签名候选.rpk",
-      "versionCode": 1
-    },
-    "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/环间短语-胶囊屏款-重新签名候选.rpk",
+      "file_name": "downloads/短语-方屏.rpk",
       "versionCode": 1
     },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/环间短语-方屏款-重新签名候选.rpk",
+      "file_name": "downloads/短语-方屏.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/短语-胶囊屏.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/短语-胶囊屏.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/短语-胶囊屏.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/短语-胶囊屏.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/短语-胶囊屏.rpk",
       "versionCode": 1
     }
   },
